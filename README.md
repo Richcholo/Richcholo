@@ -59,7 +59,6 @@ I'm a **Frontend & AI Engineer** with a background in **visual design** (esports
 
 | Project | What It Does | Focus |
 | :--- | :--- | :--- |
-| **poke-lab** | Competitive Pokémon web application and portfolio project. | `React` `TypeScript` `UI/UX` |
 | **poke-lab-brain** | Local MCP server for competitive Pokémon workflows with automated legality validation, Cobbleverse spawn/trainer data, and custom agentic skills. | `MCP` `Agentic Skills` `Local-First` |
 | **[zandzride.com](https://zandzride.com)** | Frontend web app built via spec-based development for Z and Z Transport Services, with ongoing feature updates and UI revisions. | `Frontend` `Spec-Driven` |
 
