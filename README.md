@@ -1,6 +1,6 @@
 ### Hi, I'm Richard Bengco 👋
 
-I'm a **Frontend & AI Engineer** with a background in **visual design**, focused on building intuitive web interfaces, local-first analytical tools, and **agentic coding workflows**. I specialize in turning specs into clean, shippable software—from full-stack web apps to custom MCP servers.
+I'm a **Frontend & AI Engineer** with a background in **visual design**, focused on building intuitive web interfaces, local-first analytical tools, and **agentic coding workflows**. I specialize in turning specs into clean, shippable software.
 
 - 🎯 Currently targeting **AI Engineering**, **Frontend**, and **Full-Stack** roles
 - 🤖 Working with spec-driven pipelines (`/grill-with-docs` → `/to-spec` → `/to-tickets` → `/implement`) and custom MCP servers
