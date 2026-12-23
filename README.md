@@ -4,8 +4,9 @@
 I'm a **Frontend & AI Engineer** with a background in **visual design**, focused on building intuitive web interfaces, local-first analytical tools, and **agentic coding workflows**. I specialize in turning specs into clean, shippable software—from full-stack web apps to custom MCP servers.
 
 - 🎯 Currently targeting **AI Engineering**, **Frontend**, and **Full-Stack** roles
-- 🤖 Working with spec-driven pipelines and custom MCP servers
+- 🤖 Working with spec-driven pipelines (`/grill-with-docs` → `/to-spec` → `/to-tickets` → `/implement`) and custom MCP servers
 - 🎨 Background in esports GFX/VFX & visual design (Adobe Photoshop)
+- 🏆 Placed **13th** in the DICT Capture the Flag (CTF) competition
 
 ---
 
@@ -45,6 +46,7 @@ I'm a **Frontend & AI Engineer** with a background in **visual design**, focused
 
 * **Matt Pocock's AI Coding Course** — Completed (Spec-driven & agentic coding workflows)
 * **Cisco Networking Courses** — Completed ([View badges on Credly](https://www.credly.com/users/richard-bengco/badges/credly))
+* **DICT Capture the Flag (CTF)** — **13th Place** (2026)
 
 ---
 
