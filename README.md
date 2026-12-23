@@ -23,7 +23,7 @@ I'm a **Frontend & AI Engineer** with a background in **visual design** (esports
 - 🎯 Targeting **AI Engineering**, **Frontend**, and **Full-Stack** roles
 - 🤖 Running spec-driven pipelines & custom MCP servers
 - 🎨 Turning specs & design systems into clean, shippable software
-- 🏆 Placed **13th** in the **DICT Capture the Flag (CTF)** competition (2026)
+- 🏆 Placed **13th** in the **Central Luzon Capture the Flag (CTF) 2026** (DICT Region 3 × Holy Angel University)
 
 ---
 
@@ -68,7 +68,7 @@ I'm a **Frontend & AI Engineer** with a background in **visual design** (esports
 
 * **Matt Pocock's AI Coding Course** — Completed *(Spec-driven & agentic coding workflows)*
 * **Cisco Networking Courses** — Completed *([View badges on Credly](https://www.credly.com/users/richard-bengco/badges/credly))*
-* **DICT Capture the Flag (CTF)** — **13th Place** *(2026)*
+* **Central Luzon Capture the Flag (CTF) 2026** — **13th Place** *(Jeopardy-style cybersecurity competition by DICT Region 3 & Holy Angel University School of Computing, June 23, 2026)*
 
 ---
 
